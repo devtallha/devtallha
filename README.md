@@ -1,61 +1,49 @@
-# Hey there! I'm [Tallha Mushtaq](https://tallha.dev) 👋
+# Hey, I'm [Tallha Mushtaq](https://tallha.dev)
 
-### 🚀 Senior Software Engineer | Technical Team Lead | AI Integration Expert
+### Senior Full-Stack Engineer helping SaaS startups ship scalable products
 
-I'm a **Senior Software Engineer** with **5 years** of experience architecting and leading high-performance full-stack web applications for international clients. I specialize in building scalable digital products that serve **15,000+ monthly active users** and deliver real business value through technical excellence.
+React · Next.js · Node.js · NestJS · TypeScript · AI/LLM integrations
 
----
+I'm a senior full-stack engineer and tech lead with 5+ years building SaaS products for clients in the US, Norway, Switzerland, Germany, Spain, and the UAE. Most of my work sits where product, backend architecture, and AI features meet.
 
-### ⚡ Professional Highlights
-
-- 🏆 **Top Rated** on Upwork — 100% Job Success Score across 27+ delivered projects
-- 👥 **Leadership**: Lead a team of 5 engineers on DineHome, Norway's 2nd-largest food ordering platform
-- ⚡ **Performance**: Cut load times by **38%** and production bugs by **30%** through caching, lazy loading, and structured code review
-- 🤖 **AI-Driven**: Integrate **LLMs (Claude, OpenAI)** into production SaaS products for smart automation and conversational features
-- 🌍 **Remote Veteran**: Delivered projects for clients across Norway, UAE, Switzerland, Germany, Spain, and the USA
+**Currently available 40 hrs/week for a long-term remote role with a SaaS startup or product team.**
 
 ---
 
-### 🛠️ My Technical Arsenal
+### Highlights
 
-| Category | Technologies |
+- **Top Rated on Upwork** — 100% Job Success
+- Led a team of 5 on **DineHome** (Norway), a food-ordering platform serving 15,000+ monthly users; cut load time 38% and production bugs 30%
+- Built an AI WhatsApp ordering flow for **Doocado** (USA) that reduced manual order handling by 40%
+- Ship production AI features with Claude/OpenAI APIs — conversational flows, automation, smart suggestions
+
+### Selected work
+
+- **[DineHome](https://dinehome.no)** (Norway) — Food-ordering platform, 15,000+ monthly users
+- **[Doocado](https://doocado.com)** (USA) — AI WhatsApp ordering for restaurants
+- **[Bluehouz](https://bluehouz.com)** (Switzerland) — PropTech SaaS platform
+- **[TheTutor.me](https://thetutor.me)** (UAE) — Tutoring marketplace
+- **[iSalonee](https://isalonee.com)** (UAE) — Salon & spa booking platform
+- **MedicalRadar** (Spain) — Social platform for healthcare professionals
+
+### Stack
+
+| Area | Tools |
 |---|---|
-| **Frontend** | React · Next.js · TypeScript · Redux · Tailwind CSS |
-| **Backend** | Node.js · NestJS · Express.js · REST APIs · Prisma ORM · BullMQ |
-| **Database** | MongoDB · PostgreSQL · Redis · Supabase |
-| **DevOps & Cloud** | AWS · Docker · CI/CD · Git · RabbitMQ |
-| **AI & Tooling** | Claude API · OpenAI · LLM Prompt Engineering · Cursor |
+| Frontend | React, Next.js, TypeScript, Redux, Tailwind CSS |
+| Backend | Node.js, NestJS, Express, REST APIs, Prisma, BullMQ |
+| Data | PostgreSQL, MongoDB, Redis, Supabase |
+| Cloud | AWS, Docker, CI/CD, RabbitMQ |
+| AI | Claude API, OpenAI, LLM integrations, WhatsApp API |
 
----
+### Open source
 
-### 💼 Key Projects
+- **[Compresso](https://github.com/devtallha/compresso)** — Media optimization engine built for scale: memory-safe streaming, priority queuing (Next.js, Node.js, RabbitMQ, Redis)
 
-- 🍕 **[DineHome](https://dinehome.no)** — Norway's 2nd-largest food ordering platform, serving 15,000+ monthly users
-- 🏥 **[MedicalRadar](https://medicalradar.io)** (Spain) — Social platform for healthcare professionals with real-time messaging and content feeds
-- 🤖 **[Doocado](https://doocado.com)** (USA) — AI-powered SaaS food ordering platform with LLM-driven menu suggestions
-- 🎓 **[TheTutor.me](https://thetutor.me)** (UAE) — Online tutoring marketplace connecting experts with learners
-- 💇 **[iSalonee](https://isalonee.com)** (UAE) — Multi-tenant salon & spa booking SaaS with CRM
-- 🏠 **[BlueHouz](https://bluehouz.com)** (Switzerland) — PropTech SaaS helping property owners spot overpaid utility costs
-- 🚗 **[AutokaufCheck](https://autokaufcheck-frontend.vercel.app/)** (Germany, in progress) — Connects workshops and users for vehicle inspection booking
-- 📦 **[SullawaySolutions](https://www.sullawaysolutions.com)** (USA) — Amazon accelerator agency platform for strategy, listings, and PPC
-- 💳 **Splinter** (UAE) — Fintech BNPL product with credit scoring and installment tracking
+### Work with me
 
----
-
-### 🌱 Open Source & In Progress
-
-- 🗜️ **[Compresso](https://github.com/devtallha/compresso)** — Media optimization engine built for 10k+ user scalability, with memory-safe streaming, priority queuing, and AI-ready architecture (Next.js, Node.js, RabbitMQ, Redis)
-- 🤝 **AI Business Developer** *(in progress)* — Automation bot for Upwork bidding, cold email outreach, and client hunting
-- 🎙️ **Meeting Notetaker** *(in progress)* — Records and transcribes lectures/meetings, letting users later ask an AI questions about that session
-
----
-
-### 📫 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tallha-mushtaq)
-[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devtallha@gmail.com)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=react&logoColor=white)](https://tallha.dev)
-
----
-
-*"Turning complex problems into elegant, scalable digital solutions."*
+- Portfolio: [tallha.dev](https://tallha.dev)
+- Upwork: [Top Rated, 100% Job Success](https://www.upwork.com/freelancers/~01e8066189eb6dd122)
+- LinkedIn: [tallha-mushtaq](https://www.linkedin.com/in/tallha-mushtaq/)
+- Book a call: [calendly.com/devtallha](https://calendly.com/devtallha)
+- Email: devtallha@gmail.com
