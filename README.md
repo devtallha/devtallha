@@ -1,4 +1,4 @@
-# Hey, I'm [Tallha Mushtaq](https://tallha.dev)
+# Hey, I'm [Tallha Mushtaq](https://tallha-mushtaq.vercel.app/)
 
 ### Senior Full-Stack Engineer helping SaaS startups ship scalable products
 
@@ -42,7 +42,7 @@ I'm a senior full-stack engineer and tech lead with 5+ years building SaaS produ
 
 ### Work with me
 
-- Portfolio: [tallha.dev](https://tallha.dev)
+- Portfolio: [tallha-mushtaq.vercel.app](https://tallha-mushtaq.vercel.app/)
 - Upwork: [Top Rated, 100% Job Success](https://www.upwork.com/freelancers/~01e8066189eb6dd122)
 - LinkedIn: [tallha-mushtaq](https://www.linkedin.com/in/tallha-mushtaq/)
 - Book a call: [calendly.com/devtallha](https://calendly.com/devtallha)
