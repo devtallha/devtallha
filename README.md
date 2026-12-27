@@ -21,10 +21,12 @@ I'm a senior full-stack engineer and tech lead with 5+ years building SaaS produ
 
 - **[DineHome](https://dinehome.no)** (Norway) — Food-ordering platform, 15,000+ monthly users
 - **[Doocado](https://doocado.com)** (USA) — AI WhatsApp ordering for restaurants
+- **[AutoKaufCheck](https://autokaufcheck.de)** (Germany) — Used-car inspection booking platform with verified partner workshops
 - **[Bluehouz](https://bluehouz.com)** (Switzerland) — PropTech SaaS platform
+- **SullawaySolutions** (USA) — Amazon accelerator agency platform
 - **[TheTutor.me](https://thetutor.me)** (UAE) — Tutoring marketplace
 - **[iSalonee](https://isalonee.com)** (UAE) — Salon & spa booking platform
-- **MedicalRadar** (Spain) — Social platform for healthcare professionals
+- **Healthcare Social Media Platform** (Spain) — Social platform for healthcare professionals
 
 ### Stack
 
